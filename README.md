@@ -2,7 +2,7 @@
 
 Explore Sevastopol with a friend. AlienLAN brings two-player co-op to the *Alien: Isolation* campaign on Windows. One player hosts, the other joins, and both play on their own PC.
 
-**[↓ Download V70 Pre-Alpha for Windows]([https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN-V70-Pre-Alpha.zip](https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN_V70.zip))** · [Release notes]([https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha)) · [Setup](#play-together) · [Troubleshooting](#troubleshooting)
+**[↓ Download V70 Pre-Alpha for Windows](https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN_V70.zip)** · [Release notes](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha) · [Setup](#play-together) · [Troubleshooting](#troubleshooting)
 
 > **First time playing?** Start with Mission 1. The transition to Mission 2 works. If you start with Mission 3, plan to host Mission 4 separately. The elevator can leave you in separate sessions.
 
@@ -31,7 +31,7 @@ Explore Sevastopol with a friend. AlienLAN brings two-player co-op to the *Alien
 
 Both players need a Windows PC, their own Steam copy of *Alien: Isolation*, the same AlienLAN build, and the mission unlocked in their own game. Back up your saves before testing.
 
-1. **Get the mod.** Open [the V70 release](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha) and download `AlienLAN-V70-Pre-Alpha.zip` under **Assets**. The two **Source code** downloads contain this page and its image.
+1. **Get the mod.** Open [the V70 release](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha) and download `AlienLAN_V70.zip` under **Assets**. The two **Source code** downloads contain this page and its image.
 2. **Install on both PCs.** Close the game, extract the entire ZIP into its own folder, then run `AlienLAN.exe`. Wait for the first installation to finish.
 3. **Connect your PCs.** Use the same local network. If you’re playing from different locations, join the same Radmin VPN network first.
 4. **Host.** Choose **HOST** in the launcher and load the mission you both want to play.
@@ -55,4 +55,3 @@ Once you can see each other move, you’re ready. Press **F9** for in-game chat.
 ---
 
 AlienLAN is an unofficial fan-made mod. It is not affiliated with SEGA or Creative Assembly. This repository hosts downloads and documentation. The mod is closed source. See the license notices included in the download.
-
