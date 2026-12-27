@@ -2,7 +2,7 @@
 
 Explore Sevastopol with a friend. AlienLAN brings two-player co-op to the *Alien: Isolation* campaign on Windows. One player hosts, the other joins, and both play on their own PC.
 
-**[↓ Download V70 Pre-Alpha for Windows](https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN-V70-Pre-Alpha.zip)** · [Release notes](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha) · [Setup](#play-together) · [Troubleshooting](#troubleshooting)
+**[↓ Download V70 Pre-Alpha for Windows]([https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN-V70-Pre-Alpha.zip](https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN_V70.zip))** · [Release notes]([https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha)) · [Setup](#play-together) · [Troubleshooting](#troubleshooting)
 
 > **First time playing?** Start with Mission 1. The transition to Mission 2 works. If you start with Mission 3, plan to host Mission 4 separately. The elevator can leave you in separate sessions.
 
