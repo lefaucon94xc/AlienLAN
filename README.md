@@ -2,7 +2,6 @@
 
 Explore Sevastopol with a friend. AlienLAN brings two-player co-op to the *Alien: Isolation* campaign on Windows. One player hosts, the other joins, and both play on their own PC.
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-V70%20PRE--ALPHA-48CFAE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN_V70.zip)
 [![Discord](https://img.shields.io/badge/DISCORD-JOIN%20THE%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/55M5wSDGZ9)
 
 [Release notes](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha) · [Setup](#play-together) · [Troubleshooting](#troubleshooting) · [Discord](https://discord.gg/55M5wSDGZ9)
