@@ -2,7 +2,13 @@
 
 Explore Sevastopol with a friend. AlienLAN brings two-player co-op to the *Alien: Isolation* campaign on Windows. One player hosts, the other joins, and both play on their own PC.
 
-**[↓ Download V70 Pre-Alpha for Windows](https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN_V70.zip)** · [Release notes](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha) · [Setup](#play-together) · [Troubleshooting](#troubleshooting)
+[![Download](https://img.shields.io/badge/DOWNLOAD-V70%20PRE--ALPHA-48CFAE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lefaucon94xc/AlienLAN/releases/download/v70-pre-alpha/AlienLAN_V70.zip)
+[![Discord](https://img.shields.io/badge/DISCORD-JOIN%20THE%20COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/55M5wSDGZ9)
+
+[Release notes](https://github.com/lefaucon94xc/AlienLAN/releases/tag/v70-pre-alpha) · [Setup](#play-together) · [Troubleshooting](#troubleshooting) · [Discord](https://discord.gg/55M5wSDGZ9)
+
+> **Pre-Alpha Notice**
+> AlienLAN is currently under active development. Bugs, synchronization issues and incomplete features are expected. Join our [Discord server](https://discord.gg/55M5wSDGZ9) to follow development, report issues and stay informed about upcoming updates.
 
 > **First time playing?** Start with Mission 1. The transition to Mission 2 works. If you start with Mission 3, plan to host Mission 4 separately. The elevator can leave you in separate sessions.
 
@@ -48,9 +54,24 @@ Once you can see each other move, you’re ready. Press **F9** for in-game chat.
 | You lose each other after a loading screen | Stop the session and host the destination mission directly. Have the other player join again. |
 | A player crashes | Try rejoining. If the game state differs, stop the session and host again. |
 
+## Join the community
+
+Join the official AlienLAN Discord server and be part of the development journey.
+
+- 📢 Follow development updates and announcements.
+- 📥 Get notified when new versions are released.
+- 🐛 Report bugs and synchronization issues.
+- 💡 Suggest new features and improvements.
+- 🎮 Find other players to experience the campaign with.
+- 📸 Share your screenshots and gameplay videos.
+
+[![Join Discord](https://img.shields.io/badge/JOIN%20OUR%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/55M5wSDGZ9)
+
 ## Report a problem
 
-[Open an issue](https://github.com/lefaucon94xc/AlienLAN/issues/new) with your build, mission, role (HOST or JOIN), what you did, and what each player saw. Remove private details such as IP addresses and usernames from screenshots or logs before posting.
+You can report issues directly on our [Discord server](https://discord.gg/55M5wSDGZ9) or [open a GitHub issue](https://github.com/lefaucon94xc/AlienLAN/issues/new).
+
+Please include your build, mission, role (HOST or JOIN), what you did, and what each player saw. Remove private details such as IP addresses and usernames from screenshots or logs before posting.
 
 ---
 
