@@ -13,7 +13,7 @@ Explore Sevastopol with a friend. AlienLAN brings two-player co-op to the *Alien
 
 ## Mission status
 
-[![AlienLAN V70 co-op status for December 27, 2026. Mission 3 to Mission 4 is blocked. Open the text version below for full details.](./coop-status.webp)](./coop-status.webp)
+[![AlienLAN V70 co-op status for December 27, 2026. Mission 3 to Mission 4 is blocked. Open the text version below for full details.](./coop-status-1.webp)](./coop-status-1.webp)
 
 <details>
 <summary>View all missions and transitions as text</summary>
